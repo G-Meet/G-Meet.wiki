@@ -27,6 +27,23 @@ Added the ability to monitor for cheating.
 - Object detection model that determines whether user is cheating and plots detection result graph
 
 
+## Demo
+
+#### Main browser
+
+- Login browser
+  ![loginScreen](https://github.com/G-Meet/G-Meet/blob/master/img/mainScreen.png)
+
+#### Test taker's browser
+  ![testtaker](https://github.com/G-Meet/G-Meet/blob/master/img/testTakerBrowser.png)
+
+#### Supervisor's browser
+  ![supervisor](https://github.com/G-Meet/G-Meet/blob/master/img/supervisorBrowser.png)
+
+#### Python model
+  ![model1](https://github.com/G-Meet/G-Meet/blob/master/img/model1.png)
+
+  ![model2](https://github.com/G-Meet/G-Meet/blob/master/img/model2.png)
 
 ## Author
 
