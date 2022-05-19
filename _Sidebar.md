@@ -6,20 +6,14 @@
 
 ### Introduction
 
-- Abstract
-- Motivation
-- How to Use
-- Technology
-
-### Marketing
-
-- XXD
-- XXD
-- XXD
-
-### Demo
-
-- Demo
+- [Abstract](https://github.com/G-Meet/G-Meet/wiki/#Abstract)
+- [Motivation](https://github.com/G-Meet/G-Meet/wiki/#Motivation)
+- [Demo](https://github.com/G-Meet/G-Meet/wiki/#Demo)
+- [Features](https://github.com/G-Meet/G-Meet/wiki/#Features)
+- [How to Use](https://github.com/G-Meet/G-Meet/wiki/#how-to-use)
+- [Marketing](https://github.com/G-Meet/G-Meet/wiki/#Marketing)
+- [Technical Note](https://github.com/G-Meet/G-Meet/wiki/#technical-note)
+- [Author](https://github.com/G-Meet/G-Meet/wiki/#author)
 
 
 
