@@ -6,17 +6,16 @@
 
 3. Tag the objects of your model ( one by one in dataset )
 
-  ![Yolo1](https://github.com/G-Meet/G-Meet/blob/master/img/YOLO_Imgs/YOLO1.png)
+  <img src="https://github.com/G-Meet/G-Meet/blob/master/img/YOLO_Imgs/YOLO1.png" width="60%" height="60%">
 
-  ![Yolo2](https://github.com/G-Meet/G-Meet/blob/master/img/YOLO_Imgs/YOLO2.png)
+  <img src="https://github.com/G-Meet/G-Meet/blob/master/img/YOLO_Imgs/YOLO2.png" width="60%" height="60%">
 
   You can see image num & object id above
 
 4. After tagging all the dataset, start the training by using darknet ( you should download darknet.sln execution file )
 
-  ![Yolo3](https://github.com/G-Meet/G-Meet/blob/master/img/YOLO_Imgs/YOLO3.png)
-  
-  ![Yolo4](https://github.com/G-Meet/G-Meet/blob/master/img/YOLO_Imgs/YOLO4.png)
+  <img src="https://github.com/G-Meet/G-Meet/blob/master/img/YOLO_Imgs/YOLO3.png" width="60%" height="60%">
+  <img src="https://github.com/G-Meet/G-Meet/blob/master/img/YOLO_Imgs/YOLO4.png" width="40%" height="40%">
 
   You can see loss graph above according to the train epoch
 
