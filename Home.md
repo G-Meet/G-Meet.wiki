@@ -1,8 +1,6 @@
- # G-Meet
+# G-Meet
 
 > on-line non-face-to-face test platform using WebRTC & Custom YOLO
->
-> Video link : [youtube](https://youtu.be/X1lW24KkNXI)
 
 ***
 
@@ -27,27 +25,23 @@ Added the ability to monitor for cheating.
 - Object detection model that determines whether user is cheating and plots detection result graph
 
 
+
+## Technique
+
+- 링크 추가할 것
+
+
+
+
 ## Demo
 
-#### Main browser
+- 링크 추가할 것
 
-- Login browser
-  ![loginScreen](https://github.com/G-Meet/G-Meet/blob/master/img/mainScreen.png)
 
-#### Test taker's browser
-  ![testtaker](https://github.com/G-Meet/G-Meet/blob/master/img/testTakerBrowser.png)
-
-#### Supervisor's browser
-  ![supervisor](https://github.com/G-Meet/G-Meet/blob/master/img/supervisorBrowser.png)
-
-#### YOLO custom model
-  ![model1](https://github.com/G-Meet/G-Meet/blob/master/img/model1.png)
-
-  ![model2](https://github.com/G-Meet/G-Meet/blob/master/img/model2.png)
 
 ## Author
 
-- Jang Keon ( [@JangKeon](https://github.com/JangKeon) )
+- Jang Keon ( [[@JangKeon](https://github.com/JangKeon)](https://github.com/JangKeon) )
 
-- Jeong Jaewon ( [@Joe2357](https://github.com/Joe2357) )
-- Cho Suhyun ( [@suhyunie](https://github.com/suhyunie) )
+- Jeong Jaewon ( [[@Joe2357](https://github.com/Joe2357)](https://github.com/Joe2357) )
+- Cho Suhyun ( [[@suhyunie](https://github.com/suhyunie)](https://github.com/suhyunie) )
