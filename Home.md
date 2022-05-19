@@ -98,7 +98,6 @@ So we planned this project because we thought that there would be a function tha
 > Connect users without servers + Detect the false act while taking the test
 
 - [WebRTC](https://github.com/G-Meet/G-Meet/wiki/WebRTC-%7C-Getting-Start)
-- OpenCV
 - Yolov3
 
 
