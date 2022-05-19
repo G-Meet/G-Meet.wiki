@@ -91,6 +91,12 @@ So we planned this project because we thought that there would be a function tha
 
 ## Marketing
 
+TODO
+TODO
+TODO
+TODO
+TODO
+
 
 
 ## Technical Note
