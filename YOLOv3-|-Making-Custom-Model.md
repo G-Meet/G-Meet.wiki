@@ -14,8 +14,8 @@
 
 4. After tagging all the dataset, start the training by using darknet ( you should download darknet.sln execution file )
 
-  <img src="https://github.com/G-Meet/G-Meet/blob/master/img/YOLO_Imgs/YOLO3.png" width="60%" height="60%">
-  <img src="https://github.com/G-Meet/G-Meet/blob/master/img/YOLO_Imgs/YOLO4.png" width="40%" height="40%">
+  <img src="https://github.com/G-Meet/G-Meet/blob/master/img/YOLO_Imgs/YOLO3.png" width="80%" height="80%">
+  <img src="https://github.com/G-Meet/G-Meet/blob/master/img/YOLO_Imgs/YOLO4.png" width="60%" height="60%">
 
   You can see loss graph above according to the train epoch
 
