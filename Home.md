@@ -49,7 +49,9 @@ So we planned this project because we thought that there would be a function tha
 
 [![Pre2](https://img.youtube.com/vi/X1lW24KkNXI/0.jpg)](https://www.youtube.com/watch?v=X1lW24KkNXI)
 
+## Architecture + Diagram
 
+![diagram](https://github.com/G-Meet/G-Meet/blob/master/img/diagram.png)
 
 ## Features
 
