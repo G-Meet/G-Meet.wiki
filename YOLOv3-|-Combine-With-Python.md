@@ -22,7 +22,7 @@ net = cv.dnn.readNetFromDarknet(modelConfiguration, modelWeights)
 Model Configuration is the .cfg file that used by custom model training.
 ModelWeights is trained custom model.
 
-### 부제목 3
+## 부제목 3
 
 ```python
 def drawPred(classId, conf, left, top, right, bottom):
