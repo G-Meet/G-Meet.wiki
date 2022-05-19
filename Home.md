@@ -35,7 +35,7 @@ Added the ability to monitor for cheating.
 
 ## Demo
 
-- 링크 추가할 것
+- [Go to Link](https://github.com/G-Meet/G-Meet/wiki/Demo)
 
 
 
