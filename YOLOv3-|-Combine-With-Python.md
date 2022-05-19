@@ -1,4 +1,4 @@
-## 부제목 1
+## Load custom model objects
 
 ```python
 # Load names of classes
@@ -10,7 +10,7 @@ with open(classesFile, 'rt') as f:
 
 “Obj.names” is a .txt file that having objects of your custom model. Open the file and read the object’s number and type.
 
-## 부제목 2
+## Adjust custom model cfg file and trained weights
 
 ```python
 # Give the configuration and weight files for the model and load the network using them.
@@ -22,7 +22,7 @@ net = cv.dnn.readNetFromDarknet(modelConfiguration, modelWeights)
 Model Configuration is the .cfg file that used by custom model training.
 ModelWeights is trained custom model.
 
-## 부제목 3
+## Draw boxes of the detected objects
 
 ```python
 def drawPred(classId, conf, left, top, right, bottom):
@@ -46,7 +46,7 @@ def drawPred(classId, conf, left, top, right, bottom):
 
 Draw where the objects are in the python program. ( When the objects are detected, left / top / right / bottom coordinates provided to this function. )
 
-## 부제목 4
+## Remove redundantly detected objects
 
 ```python
 # Remove the bounding boxes with low confidence using non-maxima suppression
@@ -78,7 +78,7 @@ def postprocess(frame, outs):
 
 After the objects are detected, this function removes redundant overlapping boxes.
 
-## 부제목 5
+## Detect Time measure - By Class numbers
 
 ```python
 if len(classIds) < 4:
@@ -98,7 +98,7 @@ else:
 
 While program is running, if detected objects are under 4 (Even one class is not detected) plus the `detectedTime * inferenceTime`. -> To measure accurate time.
 
-## 부제목 6
+## Draw the detecting graph using total detecting time
 
 ```python
 # Perform non maximum suppression to eliminate redundant overlapping boxes with
@@ -123,6 +123,6 @@ if recoredFrame % 10 == 0:
 
 And every 10 seconds, draw the detection graph and update continuously.
 
-## 부제목 7
+## Combine WebRTC part & YOLO part
 
 After combining the model and python code, combine javascript code of webrtc again
