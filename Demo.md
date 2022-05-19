@@ -13,7 +13,8 @@
 - Supervisor's browser
   ![supervisor](https://github.com/G-Meet/G-Meet/blob/master/img/supervisorBrowser.png)
 
-- YOLO custom model
+- YOLO custom model  
+
   ![model1](https://github.com/G-Meet/G-Meet/blob/master/img/model1.png)
 
   ![model2](https://github.com/G-Meet/G-Meet/blob/master/img/model2.png)
