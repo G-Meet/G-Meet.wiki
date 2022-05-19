@@ -41,7 +41,6 @@ Added the ability to monitor for cheating.
 
 ## Author
 
-- Jang Keon ( [[@JangKeon](https://github.com/JangKeon)](https://github.com/JangKeon) )
-
-- Jeong Jaewon ( [[@Joe2357](https://github.com/Joe2357)](https://github.com/Joe2357) )
-- Cho Suhyun ( [[@suhyunie](https://github.com/suhyunie)](https://github.com/suhyunie) )
+- Jang Keon ( [@JangKeon](https://github.com/JangKeon) )
+- Jeong Jaewon ( [@Joe2357](https://github.com/Joe2357) )
+- Cho Suhyun ( [@suhyunie](https://github.com/suhyunie) )
