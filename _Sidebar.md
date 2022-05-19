@@ -31,14 +31,6 @@
 > - [Data channels](https://github.com/G-Meet/G-Meet/wiki/WebRTC-%7C-Data-Channels)
 > - [TURN server](https://github.com/G-Meet/G-Meet/wiki/WebRTC-%7C-TURN-Server)
 
-### OpenCV
-
-1. Getting Start
-2. API
-
-> - 3123
-> - dsad
-
 ### Yolov3
 
 1. Getting Start
