@@ -31,7 +31,7 @@
 > - [Data channels](https://github.com/G-Meet/G-Meet/wiki/WebRTC-%7C-Data-Channels)
 > - [TURN server](https://github.com/G-Meet/G-Meet/wiki/WebRTC-%7C-TURN-Server)
 
-### Yolov3
+### YOLOv3
 
 1. Getting Start
 2. API
