@@ -33,8 +33,8 @@
 
 ### YOLOv3 + OpenCV
 
-1. Getting Start
+1. [Getting Start](https://github.com/G-Meet/G-Meet/wiki/YOLOv3-%7C-Getting-Start)
 2. API
 
-> - 3123
-> - 3123
+> - [Making custom model](https://github.com/G-Meet/G-Meet/wiki/YOLOv3-%7C-Making-Custom-Model)
+> - [Combine with Python code](https://github.com/G-Meet/G-Meet/wiki/YOLOv3-%7C-Combine-With-Python)
