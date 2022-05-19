@@ -96,7 +96,7 @@ else:
         detectedTime = 0
 ```
 
-While program is running, if detected objects are under 4 (Even one class is not detected) plus the detectedTime * inferenceTime. -> To measure accurate time.
+While program is running, if detected objects are under 4 (Even one class is not detected) plus the `detectedTime * inferenceTime`. -> To measure accurate time.
 
 ## 부제목 6
 
