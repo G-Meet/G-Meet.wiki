@@ -1,23 +1,23 @@
 # G-Meet
 
-## Home
+### Home
 
-- [[Overview](https://github.com/G-Meet/G-Meet/wiki)](https://github.com/G-Meet/G-Meet/wiki)
+- [Overview](https://github.com/G-Meet/G-Meet/wiki)
 
-## Introduction
+### Introduction
 
 - Abstract
 - Motivation
 - How to Use
 - Technology
 
-## Marketing
+### Marketing
 
 - XXD
 - XXD
 - XXD
 
-## Demo
+### Demo
 
 - Demo
 
@@ -25,7 +25,7 @@
 
 # Guide & API
 
-## WebRTC
+### WebRTC
 
 1. Getting Start
 2. API
@@ -33,7 +33,7 @@
 > - das
 > - dsada
 
-## OpenCV
+### OpenCV
 
 1. Getting Start
 2. API
@@ -41,7 +41,7 @@
 > - 3123
 > - dsad
 
-## Yolov3
+### Yolov3
 
 1. Getting Start
 2. API
