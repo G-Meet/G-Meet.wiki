@@ -82,7 +82,7 @@ So we planned this project because we thought that there would be a function tha
 #### Test process
 
 1. Supervisor can start the test by clicking "Start" button
-2. When the test begins, `Timer` and `Concentration rate graph` start automatically
+2. When the test begins, Timer and Concentration rate graph start automatically
 3. Client can take the test, and supervisor can monitor the clients
 4. When the Timer ends, supervisor can stop the test by clicking "End" button
 5. The whole progress ( test result, concentration rate ) will be saved to supervisor side
@@ -105,6 +105,6 @@ So we planned this project because we thought that there would be a function tha
 
 ## Author
 
-- Jang Keon ( [[@JangKeon](https://github.com/JangKeon)](https://github.com/JangKeon) )
-- Jeong Jaewon ( [[@Joe2357](https://github.com/Joe2357)](https://github.com/Joe2357) )
-- Cho Suhyun ( [[@suhyunie](https://github.com/suhyunie)](https://github.com/suhyunie) )
+- Jang Keon ( [@JangKeon](https://github.com/JangKeon) )
+- Jeong Jaewon ( [@Joe2357](https://github.com/Joe2357) )
+- Cho Suhyun ( [@suhyunie](https://github.com/suhyunie) )
