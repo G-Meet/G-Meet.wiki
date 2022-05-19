@@ -1,1 +1,1 @@
-© 2021-2022 [G-Meet](https://github.com/G-Meet). All rights reserved.
+© 2021-2022 [G-Meet](https://github.com/G-Meet).
