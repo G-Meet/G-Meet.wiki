@@ -51,7 +51,7 @@ So we planned this project because we thought that there would be a function tha
 
 ## Architecture Diagram
 
-![Architecture](https://github.com/G-Meet/G-Meet/blob/master/img/Architecture.png)
+![Architecture](https://github.com/G-Meet/G-Meet/blob/master/img/system_architecture.png)
 
 ![diagram](https://github.com/G-Meet/G-Meet/blob/master/img/diagram.png)
 
