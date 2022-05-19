@@ -2,7 +2,7 @@ We used YOLOv3 and darknet and OpenCV
 
 ## YOLOv3
 
-<img src="https://pjreddie.com/media/image/yologo_2.png" width="50%" height="50%">
+<img src="https://pjreddie.com/media/image/yologo_2.png" width="30%" height="30%">
 
 YOLOv3 is a family of object detection architectures and models pretrained on the COCO dataset, and represents [Ultralytics](https://ultralytics.com/) open-source research into future vision AI methods, incorporating lessons learned and best practices evolved over thousands of hours of research and development.
 
