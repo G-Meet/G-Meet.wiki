@@ -1,7 +1,7 @@
 ## Combine OpenCV with WebRTC
 
 OpenCV operates on Python, and WebRTC operates on javascript. Therefore, we need to find a way to run Python on javascript.
-And below is one way to achieve that method.
+And below is one of the way to achieve that method.
 
 ### Import model
 
