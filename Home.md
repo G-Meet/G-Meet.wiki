@@ -95,11 +95,7 @@ So we planned this project because we thought that there would be a function tha
 
 ## Marketing
 
-TODO
-TODO
-TODO
-TODO
-TODO
+- [Marketing](https://github.com/G-Meet/G-Meet/wiki/Home-%7C-Marketing)
 
 
 
