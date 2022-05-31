@@ -40,7 +40,7 @@ dataChannel.addEventListener('close', event => {
 
 ## Messages
 
-Sending a message on a `RTCDataChannel` is done by calling the send() function with the data we want to send. The `data` parameter for this function can be either a string, a `Blob`, an `ArrayBuffer` or and `ArrayBufferView`.
+Sending a message on a `RTCDataChannel` is done by calling the `send()` function with the data we want to send. The `data` parameter for this function can be either a string, a `Blob`, an `ArrayBuffer` or and `ArrayBufferView`.
 
 ```javascript
 const messageBox = document.querySelector('#messageBox');
