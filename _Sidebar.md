@@ -11,7 +11,7 @@
 - [Demo](https://github.com/G-Meet/G-Meet/wiki/#Demo)
 - [Features](https://github.com/G-Meet/G-Meet/wiki/#Features)
 - [How to Use](https://github.com/G-Meet/G-Meet/wiki/#how-to-use)
-- [Marketing](https://github.com/G-Meet/G-Meet/wiki/#Marketing)
+- [Marketing](https://github.com/G-Meet/G-Meet/wiki/Home-%7C-Marketing)
 - [Technical Note](https://github.com/G-Meet/G-Meet/wiki/#technical-note)
 - [Author](https://github.com/G-Meet/G-Meet/wiki/#author)
 
