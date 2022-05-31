@@ -1,5 +1,6 @@
 ## SWOT 분석
 
+![SWOT](https://github.com/G-Meet/G-Meet/blob/master/img/marketing/swot.png)
 
 - Strengths ( 강점 )
   - 미팅 플랫폼과 부정행위 방지 시스템을 결합한 **기존에 없던 서비스** 개발
@@ -21,7 +22,8 @@
 ## STP 분석
 
 - Segmentation
-
+  
+  ![segmentation](https://github.com/G-Meet/G-Meet/tree/master/img/marketing)
 
   - 인구통계적 구분 : **비대면 시험**이 필요한 시장 ( 중고등학생, 구직자, 선생님, 교수님 등 )
   - 지리적 구분 : **인터넷**을 사용할 수 있는 공간 ( 인터넷을 사용할 수 있다면 어디서든 사용 가능 )
@@ -30,9 +32,13 @@
 
 - Targeting
 
+  ![targeting](https://github.com/G-Meet/G-Meet/blob/master/img/marketing/targeting.png)
+
   - 핵심 소비자 : 공정한 비대면 시험을 치르고 싶은 **학생** + 엄격한 부정행위 감독을 희망하는 **교수**
 
 - Positioning
+
+  ![positioning](https://github.com/G-Meet/G-Meet/blob/master/img/marketing/positioning.png)
 
   - G-Meet와 유사한 기능을 가진 다른 플랫폼들과의 비교
     - 옵저뷰 : 별도의 AI 보조장치가 없어 시험 감독에서의 한계가 있음
