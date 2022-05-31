@@ -23,7 +23,7 @@
 
 - Segmentation
   
-  ![segmentation](https://github.com/G-Meet/G-Meet/tree/master/img/marketing)
+  ![segmentation](https://github.com/G-Meet/G-Meet/blob/master/img/marketing/segmentation.png)
 
   - 인구통계적 구분 : **비대면 시험**이 필요한 시장 ( 중고등학생, 구직자, 선생님, 교수님 등 )
   - 지리적 구분 : **인터넷**을 사용할 수 있는 공간 ( 인터넷을 사용할 수 있다면 어디서든 사용 가능 )
